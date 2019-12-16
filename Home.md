@@ -2,12 +2,14 @@
 
 You can delegate to this Cardano stake pool from Daedalus wallet with the following ticker: LOW
 
-Your funds are safe!
-You delegate staking from your wallet to the pool of your choice. The funds NEVER leave your wallet and you can spend or transfer them at any time. The only risk when it comes to staking is that you pick a pool that is not reliable and so you miss out on rewards.
-
 This is Low fee ADA Stake Pool.
 * fee only 1%
 * No fixed fee
 * Location Finland
+
+Your funds are safe!
+You delegate staking from your wallet to the pool of your choice. The funds NEVER leave your wallet and you can spend or transfer them at any time. The only risk when it comes to staking is that you pick a pool that is not reliable and so you miss out on rewards.
+
+[Incentivized Testnet phase of Cardano](https://staking.cardano.org/)
 
 If you have a any questions please send those to email:rausi@protonmail.com
