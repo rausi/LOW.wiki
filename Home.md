@@ -7,7 +7,7 @@ This is Low fee ADA Stake Pool.
 * No fixed fee
 * Location Finland
 
-Your funds are safe!
+Your funds are safe!<br>
 You delegate staking from your wallet to the pool of your choice. The funds NEVER leave your wallet and you can spend or transfer them at any time. The only risk when it comes to staking is that you pick a pool that is not reliable and so you miss out on rewards.
 
 [Incentivized Testnet phase of Cardano](https://staking.cardano.org/)
