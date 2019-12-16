@@ -17,7 +17,7 @@ You delegate staking from your wallet to the pool of your choice. The funds NEVE
 to email:rausi@protonmail.com
 
 ***
-!Pool info for Incentivized Testnet phase of Cardano!
+*Pool info for Incentivized Testnet phase of Cardano*<br>
 Pool Name: _LowFeeStake<br>
 _Pool Sticker: LOW_<br>
 _Pool ID: 4d193ecd7c52772c8d4cd2a316586b3a8241f42bc5d7476038a967b260ec54ab_
