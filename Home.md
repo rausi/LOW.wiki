@@ -12,7 +12,9 @@ You delegate staking from your wallet to the pool of your choice. The funds NEVE
 
 [Incentivized Testnet phase of Cardano](https://staking.cardano.org/)
 
-If you have a any questions please send those to email:rausi@protonmail.com
+If you want receive latest updates then submit your email<br>
+or have a any questions please send those<br> 
+--> to email:rausi@protonmail.com
 
 ***
 Pool Name: _LowFeeStake<br>
