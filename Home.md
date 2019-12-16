@@ -15,7 +15,8 @@ You delegate staking from your wallet to the pool of your choice. The funds NEVE
 If you have a any questions please send those to email:rausi@protonmail.com
 
 ***
-
-_Pool ID 4d193ecd7c52772c8d4cd2a316586b3a8241f42bc5d7476038a967b260ec54ab_
+_Pool Name: _LowFeeStake_
+_Pool Sticker: LOW_
+_Pool ID: 4d193ecd7c52772c8d4cd2a316586b3a8241f42bc5d7476038a967b260ec54ab_
 
 ***
