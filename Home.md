@@ -3,8 +3,8 @@
 You can delegate to this Cardano stake pool from Daedalus wallet with the following ticker: LOW
 
 This is Low fee ADA Stake Pool.
-* fee only 1%
-* No fixed fee
+* fee only 1% (tax). No fixed fee
+* 99% is rewarded for stakers! 
 * Location Finland
 
 Your funds are safe!<br>
