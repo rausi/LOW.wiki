@@ -1,5 +1,6 @@
 # Welcome to the _LowFeeStake -Pool wiki!
-
+## Pool is currently offline until testnet is more stable or mainnet support staking
+## Do NOT delegate to this pool
 Current phase is TESTNET: [Incentivized Testnet phase of Cardano](https://staking.cardano.org/)
 
 This is Low tax ADA Stake Pool.
