@@ -6,7 +6,7 @@ This is Low fee ADA Stake Pool.
 * fee only 1% (tax). No fixed fee
 * 99% is rewarded for stakers! 
 * Always online! automated and monitored stakepool
-* Own server, Location Finland
+* Own server (Ubuntu 18.04.3 LTS), Location Finland
 
 Your funds are safe!<br>
 You delegate staking from your wallet to the pool of your choice. The funds NEVER leave your wallet and you can spend or transfer them at any time.
