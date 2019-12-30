@@ -1,5 +1,5 @@
 # Welcome to the _LowFeeStake -Pool wiki!
-## This Pool is currently offline!! Use my other pool - RausiPool (RAUSI) https://github.com/rausi/RausiPool
+## This Pool is currently offline!! Use my other pool - [RausiPool (RAUSI)](https://github.com/rausi/RausiPool/wiki)
 ## Do NOT delegate to this pool!! This is for testing purposes: Incentivized Testnet phase of Cardano
 Current phase is TESTNET: [Incentivized Testnet phase of Cardano](https://staking.cardano.org/)
 
