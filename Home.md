@@ -1,6 +1,6 @@
 # Welcome to the _LowFeeStake -Pool wiki!
 ## This Pool is currently offline!! Use my other pool - RausiPool (RAUSI) https://github.com/rausi/RausiPool
-## Do NOT delegate to this pool!!
+## Do NOT delegate to this pool!! This is for testing purposes: Incentivized Testnet phase of Cardano
 Current phase is TESTNET: [Incentivized Testnet phase of Cardano](https://staking.cardano.org/)
 
 This is Low tax ADA Stake Pool.
