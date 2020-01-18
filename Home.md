@@ -1,4 +1,4 @@
-# Welcome to the RAUSI|RausiPool _LowFeeStake -Pool wiki!
+# Welcome to the RAUSI|RausiPool _LowFeeStake|LOW -Pool wiki!
 
 Current phase is TESTNET: [Incentivized Testnet phase of Cardano](https://staking.cardano.org/)
 
