@@ -1,5 +1,5 @@
 # Welcome to the RausiPool Low Tax | LOW -Pool wiki!
-
+![Distribution](https://github.com/rausi/RausiPool/blob/master/RausiPoolNew.png)
 Current phase is TESTNET: [Incentivized Testnet phase of Cardano](https://staking.cardano.org/)
 
 This is Low tax ADA Stake Pool.
