@@ -6,7 +6,7 @@ This is Low tax ADA Stake Pool.
 * Tax only 1%. No fixed fee
 * Own server (Ubuntu 18.04.3 LTS), Location Finland
 * This pool running smaller resources and priority than my other pool
-* You can also use my other pool - [RausiPool | RAUSI](https://github.com/rausi/RausiPool/wiki)
+* More info - [RausiPool | RAUSI | LOW](https://github.com/rausi/RausiPool/wiki)
 
 You can delegate to this Cardano stake pool from Yoroi or Daedalus wallets with the following ticker: LOW<br>
 [Delegation Guide](https://staking.cardano.org/en/delegation/)
