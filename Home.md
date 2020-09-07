@@ -1,7 +1,7 @@
 # Welcome to the LOW -Pool wiki!
 Mainnet --> [LOW Mainnet](https://rausipool.fi/low)
 ---
-TESTNET info below: [Incentivized Testnet phase of Cardano](https://staking.cardano.org/)
+Old TESTNET info below: 
 
 This is Low tax ADA Stake Pool.
 * Tax only 1%. No fixed fee
